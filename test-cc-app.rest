@@ -1,0 +1,10 @@
+### GET / Endpoint / Project data
+GET http://localhost:8282/api/data
+
+### POST / Endpoint / Project data
+POST http://localhost:8282/api/data
+Content-Type: application/json
+
+{
+  "name": "damian"
+}

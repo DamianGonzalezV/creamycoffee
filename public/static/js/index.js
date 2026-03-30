@@ -35,13 +35,16 @@ const router = async function () {
   console.log(match.route.view());
 };
 
+// update the address and add the entry to history
 const navigateTo = (url) => {
   history.pushState(null, null, url);
   router();
 };
 
+// listen for < > buttons
 window.addEventListener("popstate", router);
 
+// When DOM is loaded, run router() and listen for clicks to navigate
 document.addEventListener("DOMContentLoaded", () => {
   document.body.addEventListener("click", (e) => {
     if (e.target.matches("[data-link]")) {

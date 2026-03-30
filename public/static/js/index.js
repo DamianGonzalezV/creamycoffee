@@ -1,17 +1,19 @@
+import Products from "./views/Products.js";
+
 const router = async function () {
   const routes = [
     {
       path: "/",
-      view: () => console.log("products"),
+      view: Products,
     },
-    {
-      path: "/cart",
-      view: () => console.log("cart"),
-    },
-    {
-      path: "/user",
-      view: () => console.log("user"),
-    },
+    // {
+    //   path: "/cart",
+    //   view: () => console.log("cart"),
+    // },
+    // {
+    //   path: "/user",
+    //   view: () => console.log("user"),
+    // },
   ];
 
   const allRoutesObjects = routes.map((route) => {
@@ -31,8 +33,8 @@ const router = async function () {
     };
   }
 
-  console.log(match);
-  console.log(match.route.view());
+  const view = new match.route.view();
+  document.querySelector("#app").innerHTML = await view.getHtml();
 };
 
 // update the address and add the entry to history

@@ -4,15 +4,39 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./static/css/styles.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
     <title>Creamy Coffee Store</title>
   </head>
   <body>
     <nav class="nav">
       <!-- "/" homepage is also the landing and product grid -->
-      <a href="/" class="nav__link" data-link>Products</a>
-      <a href="/cart" class="nav__link" data-link>Shopping cart</a>
-      <a href="/user" class="nav__link" data-link>User</a>
+      <a href="/" class="nav__link" data-test-id="nav__link" data-link
+        ><i class="ph-bold ph-coffee-bean"></i
+      ></a>
+      <h1>CREAMY COFFEE</h1>
+      <div class="nav-rigt-side">
+        <a href="/cart" class="nav__link" data-test-id="nav__link" data-link
+          ><i class="ph-bold ph-shopping-cart-simple"></i
+        ></a>
+        <a href="/user" class="nav__link" data-test-id="nav__link" data-link
+          ><i class="ph-bold ph-user"></i
+        ></a>
+      </div>
     </nav>
+    <img
+      src="/static/img/always creamy.png"
+      alt="a creamy coffee cup with milk"
+    />
     <div id="app"></div>
     <script type="module" src="/static/js/index.js"></script>
     <!-- <main>

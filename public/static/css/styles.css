@@ -1,7 +1,6 @@
 /* 
 White Smoke: #F5F5F5
 Sunflower Gold: #f1b42f
-
 */
 
 * {
@@ -11,17 +10,63 @@ Sunflower Gold: #f1b42f
 }
 
 body {
-  height: 1000px;
-  font-family: monospace;
+  height: 2550px;
+  font-family: "Work Sans", sans-serif;
   width: max-content;
 
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   align-content: center;
   margin: auto;
 
+  overflow-x: hidden;
   /* background-color: black; */
+}
+
+/* Nav */
+.nav {
+  width: 100vw;
+  /* background-color: #e5e4e2; */
+  height: 20px;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #403d39;
+  font-size: 1.7rem;
+}
+
+.nav-rigt-side {
+  width: 6rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.nav__link {
+  text-decoration: none;
+  color: #e5e4e2;
+}
+
+.nav__link i {
+  font-size: 2rem;
+  color: #403d39;
+}
+
+/* Main image */
+img {
+  width: 500px;
+  height: 650px;
+  object-fit: cover;
 }
 
 /* Main */
@@ -38,40 +83,41 @@ main {
   height: max-content;
 
   display: grid;
-  grid-auto-flow: column;
+  grid-auto-flow: row;
   gap: 24px;
 }
 
 /* Product item */
 
 .product-item {
-  width: 400px;
-  height: 650px;
-  background-color: #e5e4e2;
+  width: 25rem;
+  height: 35rem;
+  background-color: #e5e4e262;
   padding: 12px;
   display: flex;
   flex-direction: row;
-  justify-content: flex-start;
+  justify-content: center;
   align-content: center;
   flex-wrap: wrap;
   align-items: center;
+  border-radius: 6px;
 }
 
 .product-img {
-  width: 380px;
-  height: 350px;
+  width: 25rem;
+  height: 22rem;
   object-fit: cover;
   margin-bottom: 24px;
 }
 
 .product-item h3 {
-  font-size: 32px;
-  margin-bottom: 24px;
+  font-size: 18px;
+  margin-bottom: 8px;
 }
 
 .product-description {
-  font-size: 18px;
-  margin-bottom: 24px;
+  font-size: 14px;
+  margin-bottom: 8px;
 }
 
 .add-to-cart-btn {
